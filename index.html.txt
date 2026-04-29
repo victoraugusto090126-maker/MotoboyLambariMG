@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Victor Motoboy LAMBARI-MG</title>
+</head>
+<body>
+
+  <h1>Esse é o meu WHATSAPP</h1>
+  <p>(35)9 9766-0298 🚀</p>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+  <title>Meu site bonito</title>
+  <style>
+    body {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      font-family: Arial;
+    }
+
+    h1 {
+      color: #00ffcc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Meu site estiloso 😎</h1>
+  <p>Agora já está mais bonito!</p>
+
+</body>
+</html><button onclick="mostrarMensagem()">Clique aqui</button>
+
+<script>
+  function mostrarMensagem() {
+    alert("Você clicou no botão!");
+  }
+</script><button onclick="mostrarMensagem()">Clique aqui</button>
+
+<script>
+  function mostrarMensagem() {
+    alert("Você clicou no botão!");
+  }
+</script>
